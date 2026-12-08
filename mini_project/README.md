@@ -2,7 +2,7 @@
 
 ## Link
 
-`YOUR_STREAMLIT_APP_URL` *(https://bank-transaction-categorizer-manu.streamlit.app/)*
+*https://bank-transaction-categorizer-manu.streamlit.app/*
 
 ## Project Overview
 
@@ -45,7 +45,7 @@ Users upload a bank-statement-style CSV file, view their transactions grouped in
 | Streamlit | User interface and deployment |
 | Pandas | Dataset validation, financial calculations, and filtering |
 | Groq API | Batch LLM transaction categorisation and monthly spending insight |
-| *Model Name* | *Specify the exact Groq-hosted model used (e.g., `llama-3.3-70b-versatile` or `openai/gpt-oss-20b`)* |
+| Model Name | *`openai/gpt-oss-20b`* |
 
 ## Project Structure
 
@@ -218,7 +218,7 @@ python -m streamlit run app.py
 
 The Bank Transaction Categorizer is deployed on Streamlit Community Cloud.
 
-**[Launch Bank Transaction Categorizer](https://www.google.com/search?q=YOUR_STREAMLIT_APP_URL)**
+**[Launch Bank Transaction Categorizer](https://bank-transaction-categorizer-manu.streamlit.app/=STREAMLIT_APP_URL)**
 
 `YOUR_STREAMLIT_APP_URL`
 
