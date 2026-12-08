@@ -1,0 +1,163 @@
+[
+  {
+    "txn_date": "2026-11-01",
+    "narration": "OPENING/BALANCE/NOV",
+    "debit": null,
+    "credit": 45000.0,
+    "balance": 45000.0
+  },
+  {
+    "txn_date": "2026-11-02",
+    "narration": "UPI/ZOMATO/102938",
+    "debit": 385.0,
+    "credit": null,
+    "balance": 44615.0
+  },
+  {
+    "txn_date": "2026-11-03",
+    "narration": "UPI/UBER/847291",
+    "debit": 240.5,
+    "credit": null,
+    "balance": 44374.5
+  },
+  {
+    "txn_date": "2026-11-04",
+    "narration": "POS/STARBUCKS/CHENNAI",
+    "debit": 410.0,
+    "credit": null,
+    "balance": 43964.5
+  },
+  {
+    "txn_date": "2026-11-05",
+    "narration": "ACH/NETFLIX/SUBSCRIPTION",
+    "debit": 649.0,
+    "credit": null,
+    "balance": 43315.5
+  },
+  {
+    "txn_date": "2026-11-07",
+    "narration": "UPI/SWIGGY/992811",
+    "debit": 520.0,
+    "credit": null,
+    "balance": 42795.5
+  },
+  {
+    "txn_date": "2026-11-09",
+    "narration": "POS/AMAZON/IN/77412",
+    "debit": 2499.0,
+    "credit": null,
+    "balance": 40296.5
+  },
+  {
+    "txn_date": "2026-11-10",
+    "narration": "IMPS/RENT/LANDLORD",
+    "debit": 18000.0,
+    "credit": null,
+    "balance": 22296.5
+  },
+  {
+    "txn_date": "2026-11-12",
+    "narration": "UPI/BLINKIT/334910",
+    "debit": 612.75,
+    "credit": null,
+    "balance": 21683.75
+  },
+  {
+    "txn_date": "2026-11-14",
+    "narration": "UPI/AIRTEL/PREPAID",
+    "debit": 299.0,
+    "credit": null,
+    "balance": 21384.75
+  },
+  {
+    "txn_date": "2026-11-15",
+    "narration": "NEFT/FREELANCE/CLIENT_A",
+    "debit": null,
+    "credit": 12500.0,
+    "balance": 33884.75
+  },
+  {
+    "txn_date": "2026-11-17",
+    "narration": "POS/DECATHLON/OMR",
+    "debit": 3150.0,
+    "credit": null,
+    "balance": 30734.75
+  },
+  {
+    "txn_date": "2026-11-19",
+    "narration": "UPI/BOOKMYSHOW/55102",
+    "debit": 780.0,
+    "credit": null,
+    "balance": 29954.75
+  },
+  {
+    "txn_date": "2026-11-21",
+    "narration": "ATM/WDL/HDFC/00412",
+    "debit": 2000.0,
+    "credit": null,
+    "balance": 27954.75
+  },
+  {
+    "txn_date": "2026-11-23",
+    "narration": "UPI/ZOMATO/661920",
+    "debit": 495.0,
+    "credit": null,
+    "balance": 27459.75
+  },
+  {
+    "txn_date": "2026-11-25",
+    "narration": "IMPS/REFUND/AMAZON",
+    "debit": null,
+    "credit": 1299.0,
+    "balance": 28758.75
+  },
+  {
+    "txn_date": "2026-11-27",
+    "narration": "UPI/TANGEDCO/EBILL",
+    "debit": 1840.0,
+    "credit": null,
+    "balance": 26918.75
+  },
+  {
+    "txn_date": "2026-11-29",
+    "narration": "POS/SHELL/FUEL/551",
+    "debit": 1500.0,
+    "credit": null,
+    "balance": 25418.75
+  },
+  {
+    "txn_date": "2026-12-01",
+    "narration": "UPI/ZOMATO/123",
+    "debit": 450.0,
+    "credit": null,
+    "balance": 24968.75
+  },
+  {
+    "txn_date": "2026-12-02",
+    "narration": "NEFT/SALARY/ACME CORP",
+    "debit": null,
+    "credit": 50000.0,
+    "balance": 74968.75
+  },
+  {
+    "txn_date": "2026-12-03",
+    "narration": "POS/AMAZON/98765",
+    "debit": 1299.0,
+    "credit": null,
+    "balance": 73669.75
+  },
+  {
+    "txn_date": "2026-12-05",
+    "narration": "UPI/SWIGGY/456",
+    "debit": 320.5,
+    "credit": null,
+    "balance": 73349.25
+  },
+  {
+    "txn_date": "2026-12-07",
+    "narration": "IMPS/REFUND/FLIPKART",
+    "debit": null,
+    "credit": 899.0,
+    "balance": 74248.25
+  }
+]
